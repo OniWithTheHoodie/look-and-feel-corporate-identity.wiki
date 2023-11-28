@@ -12,4 +12,4 @@ Mijn klasgenoten en ik hadden een taakverdeling gemaakt en ik had het op mij zel
 
 * [Integreren](https://github.com/OniWithTheHoodie/look-and-feel-corporate-identity/wiki/4.-Integreren-%F0%9F%93%83)
 
-* [Testen](https://github.com/OniWithTheHoodie/layout-in-css/wiki/5.-Testen-%F0%9F%A7%91%F0%9F%8F%BF%E2%80%8D%F0%9F%92%BB)
+* [Testen](https://github.com/OniWithTheHoodie/look-and-feel-corporate-identity/wiki/5.-Testen-%F0%9F%A7%91%F0%9F%8F%BF%E2%80%8D%F0%9F%92%BB)
