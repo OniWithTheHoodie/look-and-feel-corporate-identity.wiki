@@ -26,4 +26,5 @@ Contact pagina vondt hij er strak uitzien alleen met de header connectie leggen 
 Wij hebben aangeboden om uittezoeken of we een preview kunnen plaatsen van de app in een soort slideshow. Wat interactief is en toelicht wat de app is. Vondt hij een goed idee.
 
 
-Hij was erg blij mee met onze design en gaan wij verder met het uitwerken van deze punten. 
+Hij was erg blij mee met onze design.
+En de bedoeling is nu al deze punten uit te werken voor het nieuwe design.
